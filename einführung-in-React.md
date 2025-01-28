@@ -39,4 +39,4 @@ React ist eine JavaScript-Bibliothek, die von Facebook entwickelt wurde, um inte
 ```
 
 2. Dateistruktur verstehen
-- **src/: Enthält den Anwendungs-Code.
+- ```src/```: Enthält den Anwendungs-Code.
