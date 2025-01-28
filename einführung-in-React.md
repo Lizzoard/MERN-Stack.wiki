@@ -30,3 +30,13 @@ React ist eine JavaScript-Bibliothek, die von Facebook entwickelt wurde, um inte
     </div>
   );}
 
+### 🚀 Erste Schritte
+1. React installieren
+ ```bash
+   npm create vite@latest my-app
+   cd my-app
+   npm start
+```
+
+2. Dateistruktur verstehen
+- **src/: Enthält den Anwendungs-Code.
