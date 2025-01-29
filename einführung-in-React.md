@@ -6,7 +6,7 @@ React ist eine JavaScript-Bibliothek, die von Facebook entwickelt wurde, um inte
 
 ## 🔑 Wichtige Konzepte
 
-### 1️⃣ Komponenten
+### 1️⃣ [Komponenten](Komponenten)
 - **Definition:** Wiederverwendbare Bausteine, die eine bestimmte Funktionalität oder UI enthalten.
 - **Beispiel:**
   ```javascript
@@ -15,7 +15,7 @@ React ist eine JavaScript-Bibliothek, die von Facebook entwickelt wurde, um inte
   }
 
 
-### 2️⃣ State und Props
+### 2️⃣ [State und Props](State und Props)
 - **State:** Interne Daten eines Components, die sich verändern können.
 - **Props:** Daten,die von einm übergeordneten Component weitergeben werden können.
 - **Beispiele:**
