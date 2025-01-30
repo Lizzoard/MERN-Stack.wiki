@@ -15,7 +15,7 @@ React ist eine JavaScript-Bibliothek, die von Facebook entwickelt wurde, um inte
   }
 
 
-### 2️⃣ [State und Props](State und Props)
+### 2️⃣ [State und Props](State-und-Props)
 - **State:** Interne Daten eines Components, die sich verändern können.
 - **Props:** Daten,die von einm übergeordneten Component weitergeben werden können.
 - **Beispiele:**
